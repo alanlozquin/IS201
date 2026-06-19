@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke Generator</title>
+    <link href="css/gamestyle.css" rel="stylesheet" />
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="resume.html">Resume</a>
+            <a href="scratchpage.html">Scratch Page</a>
+            <a href="#">Play a Game</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h1>Random Joke Generator 😂</h1>
+
+        <div class="card">
+            <p id="joke">
+                Click the button to generate a joke!
+            </p>
+
+            <button onclick="generateJoke()">
+                Generate Joke
+            </button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright &copy; Alan Lozoya 2026</p>
+    </footer>
+
+    <script>
+        const jokes = [
+            "Why don't scientists trust atoms? Because they make up everything!",
+            "Why did the scarecrow win an award? Because he was outstanding in his field!",
+            "Why did the math book look sad? Because it had too many problems.",
+            "Why don't skeletons fight each other? They don't have the guts.",
+            "What do you call cheese that isn't yours? Nacho cheese.",
+            "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
+            "Why can't a bicycle stand up by itself? Because it's two tired.",
+            "Why did the computer go to therapy? It had too many bytes of emotional baggage.",
+            "Why did LeBron bring a ladder to the game? Because he wanted to reach new heights.",
+            "Why was Cinderella terrible at basketball? Because she kept running away from the ball."
+        ];
+
+        function generateJoke() {
+            const randomIndex = Math.floor(Math.random() * jokes.length);
+
+            document.getElementById("joke").innerText =
+                jokes[randomIndex];
+        }
+    </script>
+
+</body>
+</html>

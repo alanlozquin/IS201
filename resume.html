@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta name="description" content="" />
         <meta name="author" content="" />
-        <title>Clean Blog - Start Bootstrap Theme</title>
+        <title>Alan Lozoya - Homepage</title>
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
@@ -14,12 +14,13 @@
         <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
+        <!-- <link href="css/overwrite.css" rel="stylesheet" /> this is to overwrite any styles defined in the "overwrite.css" file -->
     </head>
     <body>
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-light" id="mainNav">
             <div class="container px-4 px-lg-5">
-                <a class="navbar-brand" href="index.html">Start Bootstrap</a>
+                <a class="navbar-brand" href="index.html">Alan Lozoya</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                     Menu
                     <i class="fas fa-bars"></i>
@@ -28,86 +29,154 @@
                     <ul class="navbar-nav ms-auto py-4 py-lg-0">
                         <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="index.html">Home</a></li>
                         <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="about.html">About Me</a></li>
-                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="resume.html">Resume</a></li>
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="#">Resume</a></li>
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="scratchpage.html">Scratch Page</a></li>
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="game.html">Play a Game</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
         <!-- Page Header-->
-        <header class="masthead" style="background-image: url('assets/img/contact-bg.jpg')">
+        <header class="masthead" style="background-image: url('assets/img/ResumeBG.png'); background-position: center;">
             <div class="container position-relative px-4 px-lg-5">
                 <div class="row gx-4 gx-lg-5 justify-content-center">
                     <div class="col-md-10 col-lg-8 col-xl-7">
-                        <div class="page-heading">
-                            <h1>Contact Me</h1>
-                            <span class="subheading">Have questions? I have answers.</span>
+                        <div class="site-heading">
+                            <h1>My Resume</h1>
+                            <span class="subheading">Education, Work Experience, Skills, and Achievements</span>
                         </div>
                     </div>
                 </div>
             </div>
         </header>
         <!-- Main Content-->
-        <main class="mb-4">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-md-10 col-lg-8 col-xl-7">
-                        <p>Want to get in touch? Fill out the form below to send me a message and I will get back to you as soon as possible!</p>
-                        <div class="my-5">
-                            <!-- * * * * * * * * * * * * * * *-->
-                            <!-- * * SB Forms Contact Form * *-->
-                            <!-- * * * * * * * * * * * * * * *-->
-                            <!-- This form is pre-integrated with SB Forms.-->
-                            <!-- To make this form functional, sign up at-->
-                            <!-- https://startbootstrap.com/solution/contact-forms-->
-                            <!-- to get an API token!-->
-                            <form id="contactForm" data-sb-form-api-token="API_TOKEN">
-                                <div class="form-floating">
-                                    <input class="form-control" id="name" type="text" placeholder="Enter your name..." data-sb-validations="required" />
-                                    <label for="name">Name</label>
-                                    <div class="invalid-feedback" data-sb-feedback="name:required">A name is required.</div>
-                                </div>
-                                <div class="form-floating">
-                                    <input class="form-control" id="email" type="email" placeholder="Enter your email..." data-sb-validations="required,email" />
-                                    <label for="email">Email address</label>
-                                    <div class="invalid-feedback" data-sb-feedback="email:required">An email is required.</div>
-                                    <div class="invalid-feedback" data-sb-feedback="email:email">Email is not valid.</div>
-                                </div>
-                                <div class="form-floating">
-                                    <input class="form-control" id="phone" type="tel" placeholder="Enter your phone number..." data-sb-validations="required" />
-                                    <label for="phone">Phone Number</label>
-                                    <div class="invalid-feedback" data-sb-feedback="phone:required">A phone number is required.</div>
-                                </div>
-                                <div class="form-floating">
-                                    <textarea class="form-control" id="message" placeholder="Enter your message here..." style="height: 12rem" data-sb-validations="required"></textarea>
-                                    <label for="message">Message</label>
-                                    <div class="invalid-feedback" data-sb-feedback="message:required">A message is required.</div>
-                                </div>
-                                <br />
-                                <!-- Submit success message-->
-                                <!---->
-                                <!-- This is what your users will see when the form-->
-                                <!-- has successfully submitted-->
-                                <div class="d-none" id="submitSuccessMessage">
-                                    <div class="text-center mb-3">
-                                        <div class="fw-bolder">Form submission successful!</div>
-                                        To activate this form, sign up at
-                                        <br />
-                                        <a href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
-                                    </div>
-                                </div>
-                                <!-- Submit error message-->
-                                <!---->
-                                <!-- This is what your users will see when there is-->
-                                <!-- an error submitting the form-->
-                                <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Error sending message!</div></div>
-                                <!-- Submit Button-->
-                                <button class="btn btn-primary text-uppercase disabled" id="submitButton" type="submit">Send</button>
-                            </form>
-                        </div>
+        <div class="container px-4 px-lg-5">
+            <div class="row gx-4 gx-lg-5 justify-content-center">
+                <div class="col-md-10 col-lg-8 col-xl-7">
+                    <!-- Post preview-->
+                    <div class="post-preview">
+                            <h2 class="post-title">Education</h2><br>
+                                <ul>
+                                    <li>
+                                        Brigham Young University (2024 - 2028)
+                                        <ul>
+                                            <li>
+                                                3.3 GPA
+                                            </li>
+                                            <li>
+                                                Bachelors in Information Systems
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
                     </div>
+                    <!-- Divider-->
+                    <hr class="my-4" />
+                    <div class="post-preview">
+                            <h2 class="post-title">Experience</h2><br>
+                                <ul>
+                                    <li>
+                                        Independent Technician Business (2017 - Present)
+                                        <ul>
+                                            <li>
+                                                Began a small tech flipping business at 16 averaging five jobs a month
+                                            </li>
+                                            <li>
+                                                Practiced transparency in repairs, negotiation, and options with customers via Facebook
+                                                interacting with 10+ customers weekly
+                                            </li>
+                                            <li>
+                                                Invested five hours weekly in finding tech to flip and advertising business
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <ul>
+                                    <li>
+                                        Sales Representative and Laborer (2023 - 2024)
+                                        <ul>
+                                            <li>
+                                                Engaged in door-to-door sales professionally interacting wtih hundreds of potential customers
+                                                weekly and creating new leads
+                                            </li>
+                                            <li>
+                                                Served in a variety of manual labor including window, tile, grout, and carpet deep cleaning
+                                                with an organized team of four
+                                            </li>
+                                            <li>
+                                                Offered strong communication among team members for unity and clear division of tasks
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                    </div>
+                    <!-- Divider-->
+                    <hr class="my-4" />
+                    <div class="post-preview">
+                            <h2 class="post-title">Leadership & Service</h2><br>
+                                <ul>
+                                    <li>
+                                        Missionary (2021 - 2023)
+                                        <ul>
+                                            <li>
+                                                Served a spanish speaking missionary trip to Oklahoma for the Church of Jesus
+                                                Christ of Latter-Day Saints
+                                            </li>
+                                            <li>
+                                                Led and participate din 10+ partnerships, building strong relationships through communication and unity
+                                            </li>
+                                            <li>
+                                                Spent 8+ hours a week organizing shcedules, setting goals, and tracking progress
+                                            </li>
+                                            <li>
+                                                Labored more than 10 hours discussing with 30+ new people daily teaching and setting up appointments
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <ul>
+                                    <li>
+                                        Youth Group Activity Coordinator (2021)
+                                        <ul>
+                                            <li>
+                                                Led and managed activities for a youth group of 50+ young men and women ages 12-17
+                                            </li>
+                                            <li>
+                                                Coordinated with other leaders to plan and budget monthly edifying activities and events with clear goals
+                                            </li>
+                                            <li>
+                                                Fostered an environment promoting a culture of collaboration and teamwork with a leading team of 9 people
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                    </div>
+                    <hr class="my-4" />
+                    <div class="post-preview">
+                    <div class="post-preview">
+                            <h2 class="post-title">Awards, Skills, and Interests</h2><br>
+                                <ul>
+                                    <li>
+                                        Fluency in Spanish and English
+                                    </li>
+                                    <li>Eagle Scout, Boy Scouts of America</li> 
+                                    <li>Excel, Solver, VBA</li>
+                                    <li>Tableau</li>
+                                    <li>Adobe media creation fluency (i.e Photoshop, Premiere Pro)</li>
+                                    <li>Detail-oriented</li>
+                                    <li>Adaptable</li>
+                                    <li>Problem-Solving</li>
+                                    
+                                </ul>
+                    </div>
+                    <hr class="my-4" />
+                    <div class="post-preview">
+                    <!-- Pager-->
                 </div>
             </div>
-        </main>
+        </div>
+        </div>
+        </div>
         <!-- Footer-->
         <footer class="border-top">
             <div class="container px-4 px-lg-5">
@@ -115,7 +184,7 @@
                     <div class="col-md-10 col-lg-8 col-xl-7">
                         <ul class="list-inline text-center">
                             <li class="list-inline-item">
-                                <a href="#!">
+                                <a href="https://x.com" target="_blank">
                                     <span class="fa-stack fa-lg">
                                         <i class="fas fa-circle fa-stack-2x"></i>
                                         <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
@@ -123,7 +192,7 @@
                                 </a>
                             </li>
                             <li class="list-inline-item">
-                                <a href="#!">
+                                <a href="https://facebook.com" target="_blank">
                                     <span class="fa-stack fa-lg">
                                         <i class="fas fa-circle fa-stack-2x"></i>
                                         <i class="fab fa-facebook-f fa-stack-1x fa-inverse"></i>
@@ -131,7 +200,7 @@
                                 </a>
                             </li>
                             <li class="list-inline-item">
-                                <a href="#!">
+                                <a href="https://github.com" target="_blank">
                                     <span class="fa-stack fa-lg">
                                         <i class="fas fa-circle fa-stack-2x"></i>
                                         <i class="fab fa-github fa-stack-1x fa-inverse"></i>
@@ -139,7 +208,7 @@
                                 </a>
                             </li>
                         </ul>
-                        <div class="small text-center text-muted fst-italic">Copyright &copy; Your Website 2023</div>
+                        <div class="small text-center text-muted fst-italic">Copyright &copy; Alan Lozoya 2026</div>
                     </div>
                 </div>
             </div>
@@ -148,10 +217,5 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
     </body>
 </html>
